@@ -1,0 +1,152 @@
+Transaction ID,Date,User ID,Book Title,Genre,Borrowing Duration (Days)
+T0001,2026-02-08,U013,Python Crash Course,Technology,22
+T0002,2026-05-18,U004,The Alchemist,Fiction,13
+T0003,2026-05-10,U007,Atomic Habits,Self-Help,3
+T0004,2026-04-18,U003,The Alchemist,Fiction,9
+T0005,2026-04-19,U002,The Alchemist,Fiction,20
+T0006,2026-02-27,U021,The Alchemist,Fiction,22
+T0007,2026-01-16,U019,Atomic Habits,Self-Help,20
+T0008,2026-02-26,U002,Python Crash Course,Technology,19
+T0009,2026-03-16,U014,Sapiens,History,6
+T0010,2026-05-27,U010,Atomic Habits,Self-Help,19
+T0011,2026-02-16,U004,,Self-Help,20
+T0012,2026-02-18,U012,Atomic Habits,Self-Help,5
+T0013,2026-01-17,U019,Atomic Habits,Self-Help,3
+T0014,2026-05-08,U022,Atomic Habits,Self-Help,19
+T0015,2026-03-22,U015,Python Crash Course,Technology,20
+T0016,2026-04-03,U010,Sapiens,History,9
+T0017,2026-06-28,U025,Ikigai,Self-Help,9
+T0018,2026-03-18,U017,The Alchemist,Fiction,17
+T0019,2026-04-25,U010,Sapiens,History,21
+T0020,2026-01-31,U017,A Brief History of Time,Science,15
+T0021,2026-03-29,U005,The Alchemist,Fiction,-3
+T0022,2026-06-21,U003,Python Crash Course,Technology,19
+T0023,2026-03-22,U011,Atomic Habits,Self-Help,24
+T0024,2026-05-08,U019,Python Crash Course,Technology,16
+T0025,2026-01-24,U009,The Alchemist,Fiction,17
+T0026,2026-01-17,U002,Atomic Habits,Self-Help,25
+T0027,2026-06-15,U019,Atomic Habits,Self-Help,23
+T0028,2026-03-14,U023,Ikigai,Self-Help,14
+T0029,2026-03-30,U001,Sapiens,History,16
+T0030,2026-06-06,U004,Python Crash Course,Technology,17
+T0031,invalid-date,U005,The Alchemist,Fiction,25
+T0032,2026-04-11,U030,To Kill a Mockingbird,Fiction,17
+T0033,2026-04-25,U013,The Alchemist,Fiction,19
+T0034,2026-02-05,U027,To Kill a Mockingbird,Fiction,15
+T0035,2026-03-13,U023,Sapiens,History,15
+T0036,2026-06-24,U029,A Brief History of Time,Science,14
+T0037,2026-02-08,U003,A Brief History of Time,Science,7
+T0038,2026-06-18,U008,The Alchemist,Fiction,2
+T0039,2026-05-31,U006,Clean Code,Technology,10
+T0040,2026-02-07,U014,To Kill a Mockingbird,Fiction,19
+T0041,2026-05-25,U011,Python Crash Course,Technology,6
+T0042,2026-05-12,U020,Atomic Habits,Self-Help,22
+T0043,2026-01-14,U015,Atomic Habits,Self-Help,23
+T0044,2026-04-11,U013,Ikigai,Self-Help,14
+T0045,2026-05-04,U021,Python Crash Course,Technology,14
+T0046,2026-01-18,U007,The Alchemist,Fiction,16
+T0047,2026-03-29,U020,The Alchemist,Fiction,3
+T0048,2026-05-26,U005,The Alchemist,Fiction,19
+T0049,2026-04-04,U020,The Alchemist,Fiction,2
+T0050,2026-02-23,U020,The Alchemist,Fiction,14
+T0051,2026-03-06,U012,The Alchemist,Fiction,21
+T0052,2026-02-01,U004,Python Crash Course,Technology,17
+T0053,2026-04-30,U016,A Brief History of Time,Science,17
+T0054,2026-02-06,U004,Python Crash Course,Technology,25
+T0055,2026-03-09,U016,Python Crash Course,Technology,24
+T0056,2026-01-06,U007,The Alchemist,Fiction,18
+T0057,2026-06-26,U018,Python Crash Course,Technology,2
+T0058,2026-03-18,U021,Ikigai,Self-Help,4
+T0059,2026-03-08,U017,Atomic Habits,Self-Help,13
+T0060,2026-04-02,U025,Sapiens,History,9
+T0061,2026-05-09,U011,Clean Code,Technology,22
+T0062,2026-02-19,U026,To Kill a Mockingbird,Fiction,9
+T0063,2026-02-28,U007,Ikigai,Self-Help,18
+T0064,2026-01-08,U001,Clean Code,Technology,10
+T0065,2026-02-19,U023,Clean Code,Technology,21
+T0066,2026-04-25,U026,A Brief History of Time,Science,25
+T0067,2026-04-04,U003,A Brief History of Time,Science,9
+T0068,2026-05-01,U007,The Alchemist,Fiction,12
+T0069,2026-06-09,U029,To Kill a Mockingbird,Fiction,21
+T0070,2026-05-03,U030,Ikigai,Self-Help,22
+T0071,2026-06-14,U003,Python Crash Course,Technology,23
+T0072,2026-04-10,U026,The Alchemist,Fiction,24
+T0073,2026-05-03,U029,Ikigai,Self-Help,7
+T0074,2026-06-12,U011,Clean Code,Technology,4
+T0075,2026-04-12,U015,Ikigai,Self-Help,14
+T0076,2026-01-22,U024,Atomic Habits,Self-Help,7
+T0077,2026-02-02,U001,The Alchemist,Fiction,6
+T0078,2026-04-30,U026,Atomic Habits,Self-Help,22
+T0079,2026-06-02,U016,The Alchemist,Fiction,23
+T0080,2026-02-09,U018,A Brief History of Time,Science,19
+T0081,2026-01-04,U026,The Alchemist,Fiction,25
+T0082,2026-05-15,U024,Atomic Habits,Self-Help,6
+T0083,2026-02-19,U027,Clean Code,Technology,8
+T0084,2026-02-24,U010,The Alchemist,Fiction,18
+T0085,2026-05-31,U011,To Kill a Mockingbird,Fiction,10
+T0086,2026-02-03,U002,Atomic Habits,Self-Help,25
+T0087,2026-04-28,U022,Python Crash Course,Technology,20
+T0088,2026-05-13,U014,Ikigai,Self-Help,18
+T0089,2026-02-08,U017,The Alchemist,Fiction,18
+T0090,2026-04-23,U025,The Alchemist,Fiction,7
+T0091,2026-02-08,U006,Atomic Habits,Self-Help,6
+T0092,2026-01-31,U018,Clean Code,Technology,3
+T0093,2026-05-13,U017,Python Crash Course,Technology,19
+T0094,2026-01-28,U029,Clean Code,Technology,19
+T0095,2026-02-18,U009,The Alchemist,Fiction,3
+T0096,2026-05-10,U015,Ikigai,Self-Help,19
+T0097,2026-01-17,U015,The Alchemist,Fiction,12
+T0098,2026-05-10,U020,Atomic Habits,Self-Help,18
+T0099,2026-03-12,U015,To Kill a Mockingbird,Fiction,18
+T0100,2026-05-03,U017,Clean Code,Technology,9
+T0101,2026-03-08,U030,Atomic Habits,Self-Help,19
+T0102,2026-02-21,U027,Sapiens,History,16
+T0103,2026-02-01,U013,The Alchemist,Fiction,16
+T0104,2026-06-21,U008,Python Crash Course,Technology,15
+T0105,2026-06-21,U010,The Alchemist,Fiction,5
+T0106,2026-02-09,U023,Sapiens,History,22
+T0107,2026-02-06,U009,Atomic Habits,Self-Help,6
+T0108,2026-02-26,U024,A Brief History of Time,Science,5
+T0109,2026-05-05,U006,Python Crash Course,Technology,23
+T0110,2026-02-11,U023,Ikigai,Self-Help,15
+T0111,2026-04-14,U011,A Brief History of Time,Science,15
+T0112,2026-03-23,U003,To Kill a Mockingbird,Fiction,25
+T0113,2026-03-28,U018,Python Crash Course,Technology,16
+T0114,2026-01-05,U013,Clean Code,Technology,12
+T0115,2026-03-17,U017,Clean Code,Technology,4
+T0116,2026-02-28,U029,The Alchemist,Fiction,5
+T0117,2026-03-11,U002,The Alchemist,Fiction,7
+T0118,2026-02-03,U027,To Kill a Mockingbird,Fiction,15
+T0119,2026-06-23,U027,Ikigai,Self-Help,10
+T0120,2026-05-18,U030,Python Crash Course,Technology,18
+T0121,2026-06-29,U011,Atomic Habits,Self-Help,4
+T0122,2026-06-26,U006,To Kill a Mockingbird,Fiction,15
+T0123,2026-03-10,U001,Sapiens,History,22
+T0124,2026-03-08,U003,The Alchemist,Fiction,21
+T0125,2026-01-18,U009,Ikigai,Self-Help,5
+T0126,2026-03-28,U018,Clean Code,Technology,15
+T0127,2026-03-10,U020,Sapiens,History,6
+T0128,2026-03-03,U004,The Alchemist,Fiction,7
+T0129,2026-02-16,U007,To Kill a Mockingbird,Fiction,11
+T0130,2026-05-16,U025,Atomic Habits,Self-Help,8
+T0131,2026-05-09,U022,Python Crash Course,Technology,7
+T0132,2026-01-05,U009,To Kill a Mockingbird,Fiction,3
+T0133,2026-05-10,U018,The Alchemist,Fiction,8
+T0134,2026-03-04,U030,Clean Code,Technology,16
+T0135,2026-06-16,U014,The Alchemist,Fiction,23
+T0136,2026-04-11,U017,Clean Code,Technology,11
+T0137,2026-02-28,U011,Atomic Habits,Self-Help,8
+T0138,2026-06-30,U024,Ikigai,Self-Help,22
+T0139,2026-03-30,U002,The Alchemist,Fiction,6
+T0140,2026-06-10,U024,The Alchemist,Fiction,10
+T0141,2026-01-15,U003,Clean Code,Technology,23
+T0142,2026-05-10,U022,Ikigai,Self-Help,11
+T0143,2026-06-27,U010,Atomic Habits,Self-Help,3
+T0144,2026-02-10,U009,Clean Code,Technology,16
+T0145,2026-04-04,U011,The Alchemist,Fiction,19
+T0146,2026-01-09,U029,Python Crash Course,Technology,11
+T0147,2026-02-16,U001,To Kill a Mockingbird,Fiction,12
+T0148,2026-05-02,U009,Python Crash Course,Technology,18
+T0149,2026-03-05,U017,Atomic Habits,Self-Help,2
+T0150,2026-01-23,U005,The Alchemist,Fiction,14
+T0001,2026-02-08,U013,Python Crash Course,Technology,22
